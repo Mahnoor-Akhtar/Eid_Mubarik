@@ -1,0 +1,11 @@
+/* TextPressure Component Styles */
+
+.text-pressure-title {
+  letter-spacing: 0.05em;
+  font-variation-settings: 'wght' 400, 'wdth' 100, 'ital' 0;
+  transition: font-variation-settings 0.05s ease-out;
+}
+
+.text-pressure-title span {
+  will-change: font-variation-settings, opacity;
+}
